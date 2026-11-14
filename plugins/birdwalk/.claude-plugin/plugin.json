@@ -1,13 +1,13 @@
 {
   "name": "birdwalk",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Work inside Birdwalk, the AI filmmaking platform: draft shots and images, write model-ready prompts, plan 3D Stage previs and navigate Project → Scene → Shot → Version through the Birdwalk connector.",
   "author": { "name": "Birdwalk Pty Ltd", "email": "hello@birdwalk.ai", "url": "https://birdwalk.ai" },
   "homepage": "https://birdwalk.ai",
   "repository": "https://github.com/Atmos-Studios-Development/birdwalk-claude-plugin",
   "license": "MIT",
-  "privacyPolicyUrl": "https://studio.birdwalk.ai/v2/privacy",
-  "termsOfServiceUrl": "https://studio.birdwalk.ai/v2/terms",
+  "privacyPolicyUrl": "https://studio.birdwalk.ai/privacy",
+  "termsOfServiceUrl": "https://studio.birdwalk.ai/terms",
   "documentationUrl": "https://github.com/Atmos-Studios-Development/birdwalk-claude-plugin#readme",
   "supportUrl": "https://birdwalk.ai/#contact",
   "keywords": ["birdwalk", "video", "filmmaking", "seedance", "kling", "veo", "previs", "stage"]
